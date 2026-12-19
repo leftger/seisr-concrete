@@ -1,11 +1,11 @@
 [package]
-name = "femr-concrete"
+name = "seisr-concrete"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.95"
 description = "OpenSees-inspired nonlinear reinforced concrete constitutive models, fiber sections, distributed-plasticity beam-columns, 3D CDP continuum, and cyclic solvers on femr"
 license = "Apache-2.0"
-repository = "https://github.com/leftger/femr-concrete"
+repository = "https://github.com/leftger/seisr-concrete"
 keywords = ["concrete", "opensees", "fea", "femr", "structural"]
 categories = ["science", "mathematics", "simulation"]
 

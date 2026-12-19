@@ -1,10 +1,10 @@
-//! Error types for `femr-concrete`.
+//! Error types for `seisr-concrete`.
 
 use femr_core::FemrError;
 use femr_material::MaterialError;
 use thiserror::Error;
 
-/// Errors returned by `femr-concrete` material, section, element, and solver routines.
+/// Errors returned by `seisr-concrete` material, section, element, and solver routines.
 #[derive(Debug, Error)]
 pub enum ConcreteError {
     /// An input parameter is physically invalid or non-finite.

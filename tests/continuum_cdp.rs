@@ -2,7 +2,7 @@
 
 use std::collections::BTreeSet;
 
-use femr_concrete::{ConcreteDamagedPlasticity, TetConcreteProblem, solve_tet_concrete_newton};
+use seisr_concrete::{ConcreteDamagedPlasticity, TetConcreteProblem, solve_tet_concrete_newton};
 use femr_core::{SolidNodalLoad, SolidSupport, TetElements, TetMesh};
 use femr_material::ConstitutiveModel;
 use femr_solver::{LineSearch, NewtonConfig};

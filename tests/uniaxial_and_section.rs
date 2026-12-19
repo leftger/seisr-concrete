@@ -1,6 +1,6 @@
 //! Integration tests for uniaxial concrete/steel models and fiber sections.
 
-use femr_concrete::{
+use seisr_concrete::{
     BendingAxis, Concrete01, Concrete02, FiberSection, ManderConfinement, Steel02,
     UniaxialMaterial, UniaxialModel,
 };

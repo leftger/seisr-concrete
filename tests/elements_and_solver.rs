@@ -1,6 +1,6 @@
 //! Integration tests for 3D distributed-plasticity beam-columns and cyclic pushover solver.
 
-use femr_concrete::{
+use seisr_concrete::{
     Concrete02, ConcreteFrameModel, DispBeamColumn, DisplacementControlConfig, FiberSection,
     ForceBeamColumn, Steel02, UniaxialMaterial, build_cyclic_protocol, solve_cyclic_displacement,
     solve_displacement_control,

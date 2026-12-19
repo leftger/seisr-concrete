@@ -1,4 +1,4 @@
-# femr-concrete
+# seisr-concrete
 
 OpenSees-inspired nonlinear reinforced concrete mechanics and solvers built on [`femr`](https://github.com/ml-rust/femr).
 
